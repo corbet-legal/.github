@@ -11,9 +11,7 @@ configuration, impact assessment, and any known mitigations.
 
 ## Scope
 
-This organization maintains public Nix configuration mechanisms. Host-specific
-values, topology, credentials, and private deployment details are out of scope
-and must never be included in reports or reproductions.
+Private legal collaboration. Client matter, credentials, and counterparty material must never appear in reports or reproductions.
 
 ## Response
 

@@ -2,19 +2,13 @@
 
 ## Questions
 
-Open a GitHub Discussion or issue in the relevant repository. Include:
+Open a GitHub issue in the relevant repository. Include:
 
 - Repository and version or commit
-- 
-  `darwinModules`, `nixidyModules`)
-- 
 - Minimal reproduction
 
-Do not include private hostnames, LAN or overlay IPs, `/home/<user>` paths,
-credentials, or secrets. Mechanism repos must stay free of private values.
+Do not include client data, credentials, counterparty material, hostnames, LAN or overlay IPs, or secrets.
 
 ## Scope
 
-Stable mechanisms get best-effort community support. Repositories marked
-experimental, or values under `experiments/`, are research notes, not support
-commitments. Private infrastructure configuration is out of scope.
+Best-effort on templates. Per-matter repos are supported only for their authorized team for the duration of the matter.
