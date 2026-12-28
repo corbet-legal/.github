@@ -1,18 +1,21 @@
 # Corbet Legal
 
-Private collaboration. Private-only legal collaboration: templates plus per-matter private repos, least-privilege teams.
+Legal templates and contracts as Typst documents.
 
-Repos here are private by default; any public exception needs explicit
-approval. The canonical ICLA v1.0: [cla-v1.0](https://git.corbet.ch/corbet-legal/cla/src/tag/cla-v1.0/CLA.md).
+Find us on: [forge](https://forge.corbet.ch/corbet-legal) - [GitHub](https://github.com/corbet-legal) - [GitLab](https://gitlab.com/corbet-legal)
 
-## Security
+## Reports
 
-Report vulnerabilities through the affected repository's private GitHub
-security advisory form. Never include client data, credentials, or
-counterparty material in reports.
+Never include client data, credentials, or counterparty material in reports.
 
-## Access lifecycle
+## Access
 
 Access is least-privilege and time-boxed: per-matter teams get only the
 matter repo(s) they need. When help ends, access is revoked promptly —
 removed from the matter team or as outside collaborator, no lingering access.
+
+## What is here
+
+| Repository | What it is |
+|---|---|
+| [cla](https://github.com/corbet-legal/cla) | The Individual Contributor License Agreement v1.0, kept in one canonical place. |
